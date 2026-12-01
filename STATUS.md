@@ -2,7 +2,7 @@
 
 **1 December 2026 release:** The current user selected Ollama qwen3:4b and
 authorized stabilization, source publication under Mwg7x/UNI and Arabic
-handover. Runtime/setup now default to Ollama. Fresh checks and the current
+handover. Runtime/setup now default to Ollama. The final local suite passed 78 tests; nine live Ollama cases and a UI-to-API chat passed. Source is published at https://github.com/mwg7x/UNI. Fresh checks and the current
 disposition of the five historical live failures are in
 [the release report](reports/ollama_release_2026-12-01.md). Older entries below
 are historical; their backend/test claims are not current-machine benchmarks.

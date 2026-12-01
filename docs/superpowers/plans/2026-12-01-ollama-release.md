@@ -17,7 +17,7 @@
 - [x] Update setup, README, current contract, ignore rules and CI. Preserve provenance and upstream release download URLs.
 - [x] Run the complete tests, lint, verified asset checks, real chat/follow-up checks and Streamlit rendering.
 - [x] Prepare Arabic architecture, algorithm, metrics, demo and question/answer documentation from code and evidence.
-- [ ] Audit the exact Git files for secrets and large/private assets; create and push Mwg7x/UNI; verify the remote commit.
+- [x] Audit the exact Git files for secrets and large/private assets; create and push Mwg7x/UNI; verify the remote commit.
 
 ## Review focus
 

@@ -124,3 +124,18 @@ submitted a real Ollama-backed action-under-two-hours request. It displayed
 three eligible Action results. This exercised UI → API → Ollama → catalog → UI.
 The bare test runner emits expected missing-ScriptRunContext warnings; the
 app itself showed no test exceptions/errors. No watchlist changes were made.
+
+## Publication verification
+
+- Published public source to https://github.com/mwg7x/UNI on branch `main`.
+- Runtime/source commit: `47700e50cdec21e9d29adc27154ae65d55b86148`.
+- Initial publication audit: **132 files**, **1,042,715 bytes**, no private
+  environment values, credential-pattern matches, large/private asset paths
+  or model/data weights. Exact pinned ranker receipt bytes verified in Git index.
+- A fresh clone from GitHub retained both receipt hashes, uv.lock and the
+  Arabic guide; it contained no `.env`, virtual environment or serving assets.
+- Independent clean Windows install/test run:
+  [Source and serving checks](https://github.com/mwg7x/UNI/actions/runs/46713042535).
+  Consult that run for its remote result; local results are recorded above.
+- This follow-up changes handover documentation only. Runtime verification
+  applies to the source commit above; no runtime code changed afterward.

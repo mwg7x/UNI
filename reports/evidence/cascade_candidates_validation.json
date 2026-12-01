@@ -1,0 +1,54 @@
+{
+  "partition": "validation",
+  "cohort_users": 2048,
+  "evaluated_users": 1936,
+  "zero_relevant": 112,
+  "relevant_targets": 14864,
+  "source_split_manifest_sha256": "f01e3272f11d1292cd4d4714291e0be9274a396d40aebb13e4bf6e248da79146",
+  "cascade_catalog_sha256": "0c1dc51754804eaafe6dbfed47989c353eb9558a663a12aedd8f2e44f7fa8410",
+  "network_guard": {
+    "mechanism": "Python audit hook denies socket connect and DNS before model imports",
+    "scope": "dedicated Python process; no system firewall or application settings modified",
+    "blocked_events": [
+      "socket.connect",
+      "socket.getaddrinfo"
+    ],
+    "self_test": {
+      "tcp_denied": true,
+      "dns_denied": true
+    },
+    "self_test_event_count": 2
+  },
+  "methods": {
+    "selected10": {
+      "recall": 0.07176662296212025,
+      "hit_rate": 0.23605371900826447,
+      "mean_candidate_count": 10.0
+    },
+    "selected100": {
+      "recall": 0.28978406561496095,
+      "hit_rate": 0.6110537190082644,
+      "mean_candidate_count": 100.0
+    },
+    "content100": {
+      "recall": 0.09504402734187947,
+      "hit_rate": 0.36415289256198347,
+      "mean_candidate_count": 100.0
+    },
+    "popularity100": {
+      "recall": 0.27873887259213326,
+      "hit_rate": 0.5800619834710744,
+      "mean_candidate_count": 100.0
+    },
+    "union50_50": {
+      "recall": 0.22776438412767908,
+      "hit_rate": 0.574896694214876,
+      "mean_candidate_count": 98.66993801652893
+    },
+    "union100_100": {
+      "recall": 0.33956743631265757,
+      "hit_rate": 0.6973140495867769,
+      "mean_candidate_count": 196.08677685950414
+    }
+  }
+}

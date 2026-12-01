@@ -1,0 +1,38 @@
+{
+  "directory": "data/processed/course_cascade/d9a9e30261317b95",
+  "fingerprint": "d9a9e30261317b95567b849ebc64efe681daa2b0d3ce767f8964fbe9f80cf980",
+  "identity": {
+    "source_directory": "data/processed/metadata_verified/ad1a928099ce44bf",
+    "source_manifest_sha256": "57a6e591e95a033c7b2a4aaaaed2f1b10c3eb7e90e7bbbc5ee25cf3c810ef0d3",
+    "source_sha256": {
+      "movie_catalog.parquet": "7298805958d6c75b284b66300dac547611a50b069ff78fb38a9dbb2fd88491ef",
+      "sample_movie_catalog.parquet": "1aec51cf4490531ee5a1de634c6ae6c113033b17966bf49a3a75b6bfc9855639"
+    },
+    "policy": "Arithmetic mean of observed full-catalog runtimes, rounded half up to minutes.",
+    "implementation_sha256": "1cd2e3110878ecbee82a6a2c2700b137b261abbd0902df5ebeaa82abb8e8eb85",
+    "duckdb_version": "1.4.4"
+  },
+  "full_known_count": 87358,
+  "full_known_sum_minutes": 8034644,
+  "full_runtime_mean": 91.97376313560292,
+  "filled_minutes": 92,
+  "full": {
+    "rows": 87585,
+    "missing_before": 227,
+    "missing_after": 0,
+    "imputed": 227,
+    "restored_source_differences": 0,
+    "wrong_fill": 0,
+    "sha256": "0c1dc51754804eaafe6dbfed47989c353eb9558a663a12aedd8f2e44f7fa8410"
+  },
+  "sample": {
+    "rows": 5683,
+    "missing_before": 2,
+    "missing_after": 0,
+    "imputed": 2,
+    "restored_source_differences": 0,
+    "wrong_fill": 0,
+    "sha256": "dc674f2db075d0e89236dd4666c84f46cde3dadfee042167d2bdb76bbab92522"
+  },
+  "sample_full_differences": 0
+}

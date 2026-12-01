@@ -1,0 +1,8 @@
+model_path: models/all_ratings_ranker/grid_32ca5ec2cd5744a1.txt
+model_sha256: 32ca5ec2cd5744a1cf2cd8bccc6852869646751ac7433b6731930df22d796031
+selection_path: reports/evidence/all_ratings_grid_validation.json
+selection_sha256: 4ad0a7e7e398a3294b39d1c4fe55a39da74b2792c127a1394f952743d4295bf9
+test_path: reports/evidence/all_ratings_grid_test.json
+test_sha256: defaadb5c35cf3cf533b46d37a946b9b1cfb793fbd778f08046d317212661445
+selected_pool: selected_content
+lightgbm_version: 4.6.0

@@ -1,0 +1,49 @@
+{
+  "status": "VALIDATION_IMPROVEMENT",
+  "selected_pool": "selected_content",
+  "selection_rule": "Highest validation Recall@10 above cascade; NDCG@10 breaks ties",
+  "validation_metrics": {
+    "cascade": {
+      "recall_at_10": 0.07176662296212018,
+      "hit_rate_at_10": 0.23605371900826447,
+      "ndcg_at_10": 0.06282303312153441
+    },
+    "selected100": {
+      "recall_at_10": 0.09294225492712647,
+      "hit_rate_at_10": 0.32076446280991733,
+      "ndcg_at_10": 0.08431038289675537
+    },
+    "selected_content": {
+      "recall_at_10": 0.09457565889180565,
+      "hit_rate_at_10": 0.33419421487603307,
+      "ndcg_at_10": 0.08758868781492125
+    },
+    "selected_popularity": {
+      "recall_at_10": 0.09226426412775138,
+      "hit_rate_at_10": 0.31921487603305787,
+      "ndcg_at_10": 0.08406183487889705
+    },
+    "all_sources": {
+      "recall_at_10": 0.09440963173714213,
+      "hit_rate_at_10": 0.33367768595041325,
+      "ndcg_at_10": 0.08749081038671858
+    }
+  },
+  "model_sha256": "ce2fb71f13beb4ea0486f71d492979e8b79a45b27a10a30577d97f19aa5567d9",
+  "lightgbm_version": "4.6.0",
+  "preparation_sha256": "c0ecda13da5e222dee9d0c4f7f4744b35b3dd8fd761317f777dfb33317f16737",
+  "network_guard": {
+    "mechanism": "Python audit hook denies socket connect and DNS before model imports",
+    "scope": "dedicated Python process; no system firewall or application settings modified",
+    "blocked_events": [
+      "socket.connect",
+      "socket.getaddrinfo"
+    ],
+    "self_test": {
+      "tcp_denied": true,
+      "dns_denied": true
+    },
+    "self_test_event_count": 2
+  },
+  "test_opened": false
+}

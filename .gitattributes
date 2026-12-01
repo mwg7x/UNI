@@ -1,0 +1,13 @@
+# Preserve exact audited Matplotlib SVG bytes, whose path data has legal trailing spaces.
+reports/figures/phase_6_*.svg whitespace=-blank-at-eol
+# Preserve the native failure traceback and profiler transcript verbatim.
+reports/evidence/advanced_full_native_run.txt whitespace=-blank-at-eol
+reports/evidence/advanced_full_profile.txt whitespace=-blank-at-eof
+# Keep raw Phase 7 progress/error transcripts byte-for-byte in the working tree.
+reports/evidence/phase_7_*.txt whitespace=-blank-at-eol,-blank-at-eof
+# These exact receipt bytes are pinned by the serving ranker configuration.
+reports/evidence/all_ratings_grid_validation.json -text whitespace=cr-at-eol
+reports/evidence/all_ratings_grid_test.json -text whitespace=cr-at-eol
+# Preserve the font license verbatim, including its original trailing space.
+static/BarlowCondensed-OFL.txt whitespace=-blank-at-eol
+src/ui/static/BarlowCondensed-OFL.txt whitespace=-blank-at-eol

@@ -1,0 +1,53 @@
+{
+  "partition": "validation",
+  "cohort_users": 2048,
+  "evaluated_users": 1936,
+  "zero_relevant": 112,
+  "source_split_manifest_sha256": "f01e3272f11d1292cd4d4714291e0be9274a396d40aebb13e4bf6e248da79146",
+  "cascade_catalog_sha256": "0c1dc51754804eaafe6dbfed47989c353eb9558a663a12aedd8f2e44f7fa8410",
+  "network_guard": {
+    "mechanism": "Python audit hook denies socket connect and DNS before model imports",
+    "scope": "dedicated Python process; no system firewall or application settings modified",
+    "blocked_events": [
+      "socket.connect",
+      "socket.getaddrinfo"
+    ],
+    "self_test": {
+      "tcp_denied": true,
+      "dns_denied": true
+    },
+    "self_test_event_count": 2
+  },
+  "metrics": {
+    "0.0": {
+      "recall": 0.06394814703672555,
+      "hit_rate": 0.2184917355371901,
+      "ndcg": 0.054747039639184474
+    },
+    "0.1": {
+      "recall": 0.07176662296212025,
+      "hit_rate": 0.23605371900826447,
+      "ndcg": 0.06282303312153444
+    },
+    "0.25": {
+      "recall": 0.07085148220380298,
+      "hit_rate": 0.27014462809917356,
+      "ndcg": 0.06618449434882986
+    },
+    "0.5": {
+      "recall": 0.06441261551700139,
+      "hit_rate": 0.2649793388429752,
+      "ndcg": 0.06233092535359049
+    },
+    "0.75": {
+      "recall": 0.050922355470096485,
+      "hit_rate": 0.22365702479338842,
+      "ndcg": 0.049689467003528505
+    },
+    "1.0": {
+      "recall": 0.030001528101980462,
+      "hit_rate": 0.13946280991735538,
+      "ndcg": 0.02987252628218919
+    }
+  }
+}

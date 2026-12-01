@@ -1,0 +1,741 @@
+{
+  "date": "2026-12-01",
+  "backend": "ollama",
+  "model": "qwen3:4b",
+  "model_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+  "api": {
+    "llm_backend": "ollama",
+    "llm_model": "qwen3:4b",
+    "app": "movie-recommender-test-preview",
+    "ready": true,
+    "cascade_loaded": true,
+    "ranker_loaded": true,
+    "busy": false,
+    "loopback_only": true
+  },
+  "checks": [
+    {
+      "message": "Show me three action films under two hours",
+      "seconds": 13.96,
+      "result": {
+        "answer": "Here are 3 action films at most 120 minutes long. I ordered them by earlier positive ratings. Ask me to change the limits or about a numbered film.",
+        "movies": [
+          {
+            "movie_id": 1198,
+            "title": "Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark) (1981)",
+            "year": 1981,
+            "runtime_minutes": 115,
+            "runtime_imputed": false,
+            "imdb_rating": 8.4,
+            "genres": [
+              "Action",
+              "Adventure"
+            ],
+            "estimated_rating": null,
+            "explanation": "Ordered by the number of earlier training ratings of at least 4 stars."
+          },
+          {
+            "movie_id": 1197,
+            "title": "Princess Bride, The (1987)",
+            "year": 1987,
+            "runtime_minutes": 98,
+            "runtime_imputed": false,
+            "imdb_rating": 8.0,
+            "genres": [
+              "Action",
+              "Adventure",
+              "Comedy",
+              "Fantasy",
+              "Romance"
+            ],
+            "estimated_rating": null,
+            "explanation": "Ordered by the number of earlier training ratings of at least 4 stars."
+          },
+          {
+            "movie_id": 541,
+            "title": "Blade Runner (1982)",
+            "year": 1982,
+            "runtime_minutes": 117,
+            "runtime_imputed": false,
+            "imdb_rating": 8.1,
+            "genres": [
+              "Action",
+              "Sci-Fi",
+              "Thriller"
+            ],
+            "estimated_rating": null,
+            "explanation": "Ordered by the number of earlier training ratings of at least 4 stars."
+          }
+        ],
+        "state": {
+          "constraints": {
+            "year_min": null,
+            "year_max": null,
+            "runtime_min": null,
+            "runtime_max": 120,
+            "imdb_min": null,
+            "imdb_max": null,
+            "genres_all": [
+              "action"
+            ]
+          },
+          "excluded_genres": [],
+          "excluded_title_terms": [],
+          "semantic_query": null,
+          "actor_name": null,
+          "company_name": null,
+          "similar_to_movie_id": null,
+          "liked_titles": [],
+          "disliked_titles": [],
+          "include_estimated_runtime": false,
+          "limit": 3,
+          "ordering": "recommended"
+        },
+        "notices": [
+          "Showing popular eligible films based on earlier aggregate ratings."
+        ],
+        "seconds": 13.951980100000014,
+        "mode": "popularity"
+      }
+    },
+    {
+      "message": "No comedy please",
+      "seconds": 7.67,
+      "result": {
+        "answer": "Here are 3 action films at most 120 minutes long, excluding comedy. I ordered them by earlier positive ratings. Ask me to change the limits or about a numbered film.",
+        "movies": [
+          {
+            "movie_id": 1198,
+            "title": "Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark) (1981)",
+            "year": 1981,
+            "runtime_minutes": 115,
+            "runtime_imputed": false,
+            "imdb_rating": 8.4,
+            "genres": [
+              "Action",
+              "Adventure"
+            ],
+            "estimated_rating": null,
+            "explanation": "Ordered by the number of earlier training ratings of at least 4 stars."
+          },
+          {
+            "movie_id": 541,
+            "title": "Blade Runner (1982)",
+            "year": 1982,
+            "runtime_minutes": 117,
+            "runtime_imputed": false,
+            "imdb_rating": 8.1,
+            "genres": [
+              "Action",
+              "Sci-Fi",
+              "Thriller"
+            ],
+            "estimated_rating": null,
+            "explanation": "Ordered by the number of earlier training ratings of at least 4 stars."
+          },
+          {
+            "movie_id": 1240,
+            "title": "Terminator, The (1984)",
+            "year": 1984,
+            "runtime_minutes": 107,
+            "runtime_imputed": false,
+            "imdb_rating": 8.1,
+            "genres": [
+              "Action",
+              "Sci-Fi",
+              "Thriller"
+            ],
+            "estimated_rating": null,
+            "explanation": "Ordered by the number of earlier training ratings of at least 4 stars."
+          }
+        ],
+        "state": {
+          "constraints": {
+            "year_min": null,
+            "year_max": null,
+            "runtime_min": null,
+            "runtime_max": 120,
+            "imdb_min": null,
+            "imdb_max": null,
+            "genres_all": [
+              "action"
+            ]
+          },
+          "excluded_genres": [
+            "comedy"
+          ],
+          "excluded_title_terms": [],
+          "semantic_query": null,
+          "actor_name": null,
+          "company_name": null,
+          "similar_to_movie_id": null,
+          "liked_titles": [],
+          "disliked_titles": [],
+          "include_estimated_runtime": false,
+          "limit": 3,
+          "ordering": "recommended"
+        },
+        "notices": [
+          "Showing popular eligible films based on earlier aggregate ratings."
+        ],
+        "seconds": 7.668399499999964,
+        "mode": "popularity"
+      }
+    },
+    {
+      "message": "Give me the top five films in 2024",
+      "seconds": 8.65,
+      "result": {
+        "answer": "I found 4 of the 5 requested films released in 2024. Ordered by highest catalog IMDb rating. Ask me to change the limits or about a numbered film.",
+        "movies": [
+          {
+            "movie_id": 198149,
+            "title": "Wicked",
+            "year": 2024,
+            "runtime_minutes": 160,
+            "runtime_imputed": false,
+            "imdb_rating": 7.3,
+            "genres": [
+              "Drama",
+              "Fantasy",
+              "Romance"
+            ],
+            "estimated_rating": null,
+            "explanation": "Ordered by catalog IMDb rating."
+          },
+          {
+            "movie_id": 210579,
+            "title": "What About Love",
+            "year": 2024,
+            "runtime_minutes": 114,
+            "runtime_imputed": false,
+            "imdb_rating": 6.3,
+            "genres": [
+              "Drama",
+              "Romance"
+            ],
+            "estimated_rating": null,
+            "explanation": "Ordered by catalog IMDb rating."
+          },
+          {
+            "movie_id": 225715,
+            "title": "Addiction",
+            "year": 2024,
+            "runtime_minutes": 137,
+            "runtime_imputed": false,
+            "imdb_rating": 6.2,
+            "genres": [
+              "Action"
+            ],
+            "estimated_rating": null,
+            "explanation": "Ordered by catalog IMDb rating."
+          },
+          {
+            "movie_id": 270352,
+            "title": "Dead Men In The Skitrack",
+            "year": 2024,
+            "runtime_minutes": 89,
+            "runtime_imputed": false,
+            "imdb_rating": 5.1,
+            "genres": [
+              "Comedy",
+              "Horror",
+              "Mystery"
+            ],
+            "estimated_rating": null,
+            "explanation": "Ordered by catalog IMDb rating."
+          }
+        ],
+        "state": {
+          "constraints": {
+            "year_min": 2024,
+            "year_max": 2024,
+            "runtime_min": null,
+            "runtime_max": null,
+            "imdb_min": null,
+            "imdb_max": null,
+            "genres_all": []
+          },
+          "excluded_genres": [],
+          "excluded_title_terms": [],
+          "semantic_query": null,
+          "actor_name": null,
+          "company_name": null,
+          "similar_to_movie_id": null,
+          "liked_titles": [],
+          "disliked_titles": [],
+          "include_estimated_runtime": false,
+          "limit": 5,
+          "ordering": "imdb_highest"
+        },
+        "notices": [],
+        "seconds": 8.649289199999998,
+        "mode": "imdb_highest"
+      }
+    },
+    {
+      "message": "I like The Matrix and dislike Titanic. Recommend three films",
+      "seconds": 24.86,
+      "result": {
+        "answer": "Here are 3 films. I used the liked and disliked titles you named in this conversation. Ask me to change the limits or about a numbered film.",
+        "movies": [
+          {
+            "movie_id": 6934,
+            "title": "Matrix Revolutions, The (2003)",
+            "year": 2003,
+            "runtime_minutes": 129,
+            "runtime_imputed": false,
+            "imdb_rating": 6.8,
+            "genres": [
+              "Action",
+              "Adventure",
+              "Sci-Fi",
+              "Thriller",
+              "IMAX"
+            ],
+            "estimated_rating": null,
+            "explanation": "Ranked using earlier high and low ratings, content and popularity."
+          },
+          {
+            "movie_id": 4226,
+            "title": "Memento (2000)",
+            "year": 2000,
+            "runtime_minutes": 113,
+            "runtime_imputed": false,
+            "imdb_rating": 8.4,
+            "genres": [
+              "Mystery",
+              "Thriller"
+            ],
+            "estimated_rating": null,
+            "explanation": "Ranked using earlier high and low ratings, content and popularity."
+          },
+          {
+            "movie_id": 97752,
+            "title": "Cloud Atlas (2012)",
+            "year": 2012,
+            "runtime_minutes": 172,
+            "runtime_imputed": false,
+            "imdb_rating": 7.3,
+            "genres": [
+              "Drama",
+              "Sci-Fi",
+              "IMAX"
+            ],
+            "estimated_rating": null,
+            "explanation": "Ranked using earlier high and low ratings, content and popularity."
+          }
+        ],
+        "state": {
+          "constraints": {
+            "year_min": null,
+            "year_max": null,
+            "runtime_min": null,
+            "runtime_max": null,
+            "imdb_min": null,
+            "imdb_max": null,
+            "genres_all": []
+          },
+          "excluded_genres": [],
+          "excluded_title_terms": [],
+          "semantic_query": null,
+          "actor_name": null,
+          "company_name": null,
+          "similar_to_movie_id": null,
+          "liked_titles": [
+            {
+              "title": "The Matrix",
+              "kind": "film"
+            }
+          ],
+          "disliked_titles": [
+            {
+              "title": "Titanic",
+              "kind": "film"
+            }
+          ],
+          "include_estimated_runtime": false,
+          "limit": 3,
+          "ordering": "recommended"
+        },
+        "notices": [],
+        "seconds": 24.847644800000012,
+        "mode": "preferences"
+      }
+    }
+  ],
+  "historical_failure_rechecks": [
+    {
+      "message": "I liked The Matrix and disliked Titanic. Recommend five films.",
+      "status": 200,
+      "seconds": 25.29,
+      "result": {
+        "answer": "Here are 5 films. I used the liked and disliked titles you named in this conversation. Ask me to change the limits or about a numbered film.",
+        "movies": [
+          {
+            "movie_id": 6934,
+            "title": "Matrix Revolutions, The (2003)",
+            "year": 2003,
+            "runtime_minutes": 129,
+            "runtime_imputed": false,
+            "imdb_rating": 6.8,
+            "genres": [
+              "Action",
+              "Adventure",
+              "Sci-Fi",
+              "Thriller",
+              "IMAX"
+            ],
+            "estimated_rating": null,
+            "explanation": "Ranked using earlier high and low ratings, content and popularity."
+          },
+          {
+            "movie_id": 4226,
+            "title": "Memento (2000)",
+            "year": 2000,
+            "runtime_minutes": 113,
+            "runtime_imputed": false,
+            "imdb_rating": 8.4,
+            "genres": [
+              "Mystery",
+              "Thriller"
+            ],
+            "estimated_rating": null,
+            "explanation": "Ranked using earlier high and low ratings, content and popularity."
+          },
+          {
+            "movie_id": 97752,
+            "title": "Cloud Atlas (2012)",
+            "year": 2012,
+            "runtime_minutes": 172,
+            "runtime_imputed": false,
+            "imdb_rating": 7.3,
+            "genres": [
+              "Drama",
+              "Sci-Fi",
+              "IMAX"
+            ],
+            "estimated_rating": null,
+            "explanation": "Ranked using earlier high and low ratings, content and popularity."
+          },
+          {
+            "movie_id": 6365,
+            "title": "Matrix Reloaded, The (2003)",
+            "year": 2003,
+            "runtime_minutes": 138,
+            "runtime_imputed": false,
+            "imdb_rating": 7.2,
+            "genres": [
+              "Action",
+              "Adventure",
+              "Sci-Fi",
+              "Thriller",
+              "IMAX"
+            ],
+            "estimated_rating": null,
+            "explanation": "Ranked using earlier high and low ratings, content and popularity."
+          },
+          {
+            "movie_id": 113345,
+            "title": "Jupiter Ascending (2015)",
+            "year": 2015,
+            "runtime_minutes": 127,
+            "runtime_imputed": false,
+            "imdb_rating": 5.3,
+            "genres": [
+              "Action",
+              "Adventure",
+              "Sci-Fi"
+            ],
+            "estimated_rating": null,
+            "explanation": "Ranked using earlier high and low ratings, content and popularity."
+          }
+        ],
+        "state": {
+          "constraints": {
+            "year_min": null,
+            "year_max": null,
+            "runtime_min": null,
+            "runtime_max": null,
+            "imdb_min": null,
+            "imdb_max": null,
+            "genres_all": []
+          },
+          "excluded_genres": [],
+          "excluded_title_terms": [],
+          "semantic_query": null,
+          "actor_name": null,
+          "company_name": null,
+          "similar_to_movie_id": null,
+          "liked_titles": [
+            {
+              "title": "The Matrix",
+              "kind": "film"
+            }
+          ],
+          "disliked_titles": [
+            {
+              "title": "Titanic",
+              "kind": "film"
+            }
+          ],
+          "include_estimated_runtime": false,
+          "limit": 5,
+          "ordering": "recommended"
+        },
+        "notices": [],
+        "seconds": 25.26817660000006,
+        "mode": "preferences"
+      }
+    },
+    {
+      "message": "Give me the top three Pixar films from 2010 to 2020",
+      "status": 200,
+      "seconds": 11.42,
+      "result": {
+        "answer": "Here are 3 films from 2010 onward through 2020 from Pixar. Ordered by highest catalog IMDb rating. Ask me to change the limits or about a numbered film.",
+        "movies": [
+          {
+            "movie_id": 177765,
+            "title": "Coco (2017)",
+            "year": 2017,
+            "runtime_minutes": 105,
+            "runtime_imputed": false,
+            "imdb_rating": 8.4,
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Children"
+            ],
+            "estimated_rating": null,
+            "explanation": "Ordered by catalog IMDb rating."
+          },
+          {
+            "movie_id": 78499,
+            "title": "Toy Story 3 (2010)",
+            "year": 2010,
+            "runtime_minutes": 103,
+            "runtime_imputed": false,
+            "imdb_rating": 8.3,
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Children",
+              "Comedy",
+              "Fantasy",
+              "IMAX"
+            ],
+            "estimated_rating": null,
+            "explanation": "Ordered by catalog IMDb rating."
+          },
+          {
+            "movie_id": 134853,
+            "title": "Inside Out (2015)",
+            "year": 2015,
+            "runtime_minutes": 95,
+            "runtime_imputed": false,
+            "imdb_rating": 8.1,
+            "genres": [
+              "Adventure",
+              "Animation",
+              "Children",
+              "Comedy",
+              "Drama",
+              "Fantasy"
+            ],
+            "estimated_rating": null,
+            "explanation": "Ordered by catalog IMDb rating."
+          }
+        ],
+        "state": {
+          "constraints": {
+            "year_min": 2010,
+            "year_max": 2020,
+            "runtime_min": null,
+            "runtime_max": null,
+            "imdb_min": null,
+            "imdb_max": null,
+            "genres_all": []
+          },
+          "excluded_genres": [],
+          "excluded_title_terms": [],
+          "semantic_query": null,
+          "actor_name": null,
+          "company_name": "Pixar",
+          "similar_to_movie_id": null,
+          "liked_titles": [],
+          "disliked_titles": [],
+          "include_estimated_runtime": false,
+          "limit": 3,
+          "ordering": "imdb_highest"
+        },
+        "notices": [],
+        "seconds": 11.4137475,
+        "mode": "imdb_highest"
+      }
+    },
+    {
+      "message": "Recommend five films released in 3000",
+      "status": 200,
+      "seconds": 8.53,
+      "result": {
+        "answer": "I couldn't find a film that meets all those limits. Try relaxing one of them.",
+        "movies": [],
+        "state": {
+          "constraints": {
+            "year_min": 3000,
+            "year_max": 3000,
+            "runtime_min": null,
+            "runtime_max": null,
+            "imdb_min": null,
+            "imdb_max": null,
+            "genres_all": []
+          },
+          "excluded_genres": [],
+          "excluded_title_terms": [],
+          "semantic_query": null,
+          "actor_name": null,
+          "company_name": null,
+          "similar_to_movie_id": null,
+          "liked_titles": [],
+          "disliked_titles": [],
+          "include_estimated_runtime": false,
+          "limit": 5,
+          "ordering": "recommended"
+        },
+        "notices": [
+          "No eligible movies match your filters. Try relaxing a requirement."
+        ],
+        "seconds": 8.531269499999894,
+        "mode": "popularity"
+      }
+    },
+    {
+      "message": "Show me films starring Zzznonexistent Actor",
+      "status": 200,
+      "seconds": 14.9,
+      "result": {
+        "answer": "I couldn't find films credited to Zzznonexistent Actor in our data.",
+        "movies": [],
+        "state": {
+          "constraints": {
+            "year_min": null,
+            "year_max": null,
+            "runtime_min": null,
+            "runtime_max": null,
+            "imdb_min": null,
+            "imdb_max": null,
+            "genres_all": []
+          },
+          "excluded_genres": [],
+          "excluded_title_terms": [],
+          "semantic_query": null,
+          "actor_name": "Zzznonexistent Actor",
+          "company_name": null,
+          "similar_to_movie_id": null,
+          "liked_titles": [],
+          "disliked_titles": [],
+          "include_estimated_runtime": false,
+          "limit": 10,
+          "ordering": "recommended"
+        },
+        "notices": [],
+        "seconds": 14.896339500000067,
+        "mode": "unavailable_actor"
+      }
+    },
+    {
+      "message": "Show me films produced by Zzznonexistent Studio",
+      "status": 200,
+      "seconds": 15.33,
+      "result": {
+        "answer": "I couldn't find films from Zzznonexistent Studio in our data.",
+        "movies": [],
+        "state": {
+          "constraints": {
+            "year_min": null,
+            "year_max": null,
+            "runtime_min": null,
+            "runtime_max": null,
+            "imdb_min": null,
+            "imdb_max": null,
+            "genres_all": []
+          },
+          "excluded_genres": [],
+          "excluded_title_terms": [],
+          "semantic_query": null,
+          "actor_name": null,
+          "company_name": "Zzznonexistent Studio",
+          "similar_to_movie_id": null,
+          "liked_titles": [],
+          "disliked_titles": [],
+          "include_estimated_runtime": false,
+          "limit": 10,
+          "ordering": "recommended"
+        },
+        "notices": [],
+        "seconds": 15.323189299999967,
+        "mode": "unavailable_company"
+      }
+    }
+  ],
+  "data_stats": {
+    "catalog": [
+      [
+        "movie",
+        71317
+      ],
+      [
+        "tvMovie",
+        6064
+      ],
+      [
+        "short",
+        5260
+      ],
+      [
+        "video",
+        2320
+      ],
+      [
+        "tvSpecial",
+        907
+      ],
+      [
+        "tvEpisode",
+        767
+      ],
+      [
+        "tvMiniSeries",
+        537
+      ],
+      [
+        "tvShort",
+        171
+      ],
+      [
+        "tvSeries",
+        136
+      ],
+      [
+        null,
+        82
+      ],
+      [
+        "musicVideo",
+        22
+      ],
+      [
+        "videoGame",
+        2
+      ]
+    ],
+    "ratings": [
+      25388198,
+      200669,
+      71258,
+      0.5,
+      5.0
+    ]
+  }
+}

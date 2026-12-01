@@ -1,0 +1,8 @@
+{
+  "selection_rule": "Highest validation Recall@100 among candidate sets with at most 100 movies; Hit Rate@100 breaks ties",
+  "selected_method": "selected100",
+  "validation_recall_at_100": 0.28978406561496095,
+  "validation_hit_rate_at_100": 0.6110537190082644,
+  "validation_receipt_sha256": "4c2deae591467fbdfb418938a85087d22220a5c5756a069580c1d2e96c2060f6",
+  "test_opened_for_selection": false
+}

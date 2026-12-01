@@ -1,0 +1,53 @@
+{
+  "status": "TEST_AUDIT",
+  "selected_pool": "selected_content",
+  "metrics": {
+    "active": {
+      "recall_at_10": 0.07775465525204271,
+      "hit_rate_at_10": 0.31323454266734796,
+      "ndcg_at_10": 0.0715631610068584
+    },
+    "grid": {
+      "recall_at_10": 0.08267853532087972,
+      "hit_rate_at_10": 0.33367399080224835,
+      "ndcg_at_10": 0.07586104513086134
+    }
+  },
+  "paired_bootstrap": {
+    "recall_at_10": {
+      "delta": 0.004923880068837127,
+      "bootstrap_95_interval": [
+        -0.00016952572520118997,
+        0.010102732714940284
+      ]
+    },
+    "hit_rate_at_10": {
+      "delta": 0.020439448134900357,
+      "bootstrap_95_interval": [
+        0.007153806847215125,
+        0.033737864077669835
+      ]
+    },
+    "ndcg_at_10": {
+      "delta": 0.0042978841240028974,
+      "bootstrap_95_interval": [
+        0.0009671371046329813,
+        0.007693769863530868
+      ]
+    }
+  },
+  "validation_sha256_before_test": "4ad0a7e7e398a3294b39d1c4fe55a39da74b2792c127a1394f952743d4295bf9",
+  "network_guard": {
+    "mechanism": "Python audit hook denies socket connect and DNS before model imports",
+    "scope": "dedicated Python process; no system firewall or application settings modified",
+    "blocked_events": [
+      "socket.connect",
+      "socket.getaddrinfo"
+    ],
+    "self_test": {
+      "tcp_denied": true,
+      "dns_denied": true
+    },
+    "self_test_event_count": 2
+  }
+}

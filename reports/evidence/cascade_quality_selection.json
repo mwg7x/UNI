@@ -1,0 +1,11 @@
+{
+  "selection_rule": "Highest validation Recall@10 among tested positive content weights; NDCG@10 then smaller weight break ties",
+  "selected_content_weight_no_text": 0.1,
+  "content_weight_with_text": 1.0,
+  "validation_users": 1936,
+  "validation_recall": 0.07176662296212025,
+  "baseline_recall": 0.030001528101980462,
+  "validation_receipt_sha256": "651dde00ed2448ff55f0376d74e00de49bea1322d483cbb8e11310da50912ae1",
+  "config_sha256": "8fafde63174b1a9d144008936b69b53538648130bf10be31d05de5f805c3c379",
+  "test_opened_for_selection": false
+}

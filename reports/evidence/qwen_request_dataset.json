@@ -1,0 +1,18 @@
+{
+  "source": "deterministic synthetic project rules",
+  "splits": {
+    "test": {
+      "rows": 10,
+      "sha256": "ae5621194effc54fe53d850fc9923381c73aecc163834889c85555d96cc8c6a4"
+    },
+    "train": {
+      "rows": 99,
+      "sha256": "04ef198a864074a3a1cef50381c042ba5ce316b4af48884944cdc78c23ee5e07"
+    },
+    "validation": {
+      "rows": 10,
+      "sha256": "870510d8109c3ddb28f3a289814e80463ce29ac6d330279e0145eb13bcf790c2"
+    }
+  },
+  "version": 1
+}

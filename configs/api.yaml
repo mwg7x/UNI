@@ -1,0 +1,6 @@
+host: 127.0.0.1
+port: 8000
+workers: 1
+base_path: /api/v1
+streamlit_port: 8501
+poster_port: 8001

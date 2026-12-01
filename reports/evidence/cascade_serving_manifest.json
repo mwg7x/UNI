@@ -1,0 +1,11 @@
+{
+  "status": "PASSED",
+  "source_catalog_manifest_sha256": "85add50240820bea829fe5c846ab25e0bd3fba86714a432866362f59fb3ac77b",
+  "source_split_manifest_sha256": "f01e3272f11d1292cd4d4714291e0be9274a396d40aebb13e4bf6e248da79146",
+  "files": {
+    "movie_catalog.parquet": "0c1dc51754804eaafe6dbfed47989c353eb9558a663a12aedd8f2e44f7fa8410",
+    "train.parquet": "ffbe4558b7c38d4f24acc958d9e75c1f47b1c91c5280fbd206e43a422327c3c3",
+    "train_feature_events.parquet": "02ff22b47344a81fbdda224b472e2553ca50eba48d729a81283f47e3fc8f27ba",
+    "movie_availability.parquet": "60f4cb3a985bf670aba0a5942e0197f9e6fb2588fa13cdc8642e74cbaf4f3b38"
+  }
+}

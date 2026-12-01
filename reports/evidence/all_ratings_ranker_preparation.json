@@ -1,0 +1,55 @@
+{
+  "status": "PREPARED",
+  "train": {
+    "partition": "train",
+    "queries_requested": 4997,
+    "queries_retained": 4563,
+    "candidate_rows": 927117,
+    "positive_candidate_rows": 31669,
+    "explicit_negative_rows": 3648,
+    "cache_sha256": "2220d750610e4bdb21b1095484f9e7cd40c08edb946670a8f1076a6531c8d86a"
+  },
+  "validation": {
+    "partition": "validation",
+    "queries_requested": 1936,
+    "queries_retained": 1936,
+    "candidate_rows": 393299,
+    "positive_candidate_rows": 4099,
+    "explicit_negative_rows": 0,
+    "cache_sha256": "f9234dc620fadf2fc33a25062744a5f15fdd2f113cb5ed2825729e128d9ad26f"
+  },
+  "features": [
+    "cascade_score",
+    "content_similarity",
+    "positive_popularity",
+    "positive_similarity",
+    "negative_similarity",
+    "genre_affinity",
+    "release_age_years",
+    "runtime_minutes",
+    "year",
+    "history_count_log",
+    "history_positive_fraction",
+    "history_negative_fraction",
+    "selected100",
+    "content100",
+    "popularity100"
+  ],
+  "seed": 42,
+  "cutoff_fraction": 0.7,
+  "cascade_catalog_sha256": "0c1dc51754804eaafe6dbfed47989c353eb9558a663a12aedd8f2e44f7fa8410",
+  "split_manifest_sha256": "f01e3272f11d1292cd4d4714291e0be9274a396d40aebb13e4bf6e248da79146",
+  "network_guard": {
+    "mechanism": "Python audit hook denies socket connect and DNS before model imports",
+    "scope": "dedicated Python process; no system firewall or application settings modified",
+    "blocked_events": [
+      "socket.connect",
+      "socket.getaddrinfo"
+    ],
+    "self_test": {
+      "tcp_denied": true,
+      "dns_denied": true
+    },
+    "self_test_event_count": 2
+  }
+}

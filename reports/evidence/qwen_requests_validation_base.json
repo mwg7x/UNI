@@ -1,0 +1,1434 @@
+{
+  "zero_shot": {
+    "valid": 3,
+    "exact": 2,
+    "total": 10,
+    "exact_accuracy": 0.2,
+    "field_accuracy": {
+      "constraints": 0.3,
+      "excluded_genres": 0.3,
+      "semantic_query": 0.3,
+      "liked_titles": 0.3,
+      "disliked_titles": 0.3,
+      "include_estimated_runtime": 0.3,
+      "limit": 0.3,
+      "ordering": 0.3
+    },
+    "rows": [
+      {
+        "message": "Give me the top five action movies in 2020",
+        "valid": false,
+        "exact": false,
+        "error": "The language model returned an unsupported action",
+        "seconds": 6.21
+      },
+      {
+        "message": "Show me three comedies from 2015 to 2019",
+        "valid": false,
+        "exact": false,
+        "error": "The language model returned an unsupported action",
+        "seconds": 6.566
+      },
+      {
+        "message": "I enjoyed The Matrix but hated Titanic; what next?",
+        "patch": {
+          "intent": "recommend",
+          "semantic_query": "The Matrix",
+          "liked_titles": [
+            {
+              "title": "The Matrix",
+              "kind": "film"
+            }
+          ],
+          "disliked_titles": [
+            {
+              "title": "Titanic",
+              "kind": "film"
+            }
+          ],
+          "limit": 10,
+          "ordering": "recommended"
+        },
+        "valid": true,
+        "exact": true,
+        "field_matches": {
+          "constraints": true,
+          "excluded_genres": true,
+          "semantic_query": true,
+          "liked_titles": true,
+          "disliked_titles": true,
+          "include_estimated_runtime": true,
+          "limit": true,
+          "ordering": true
+        },
+        "intent_match": true,
+        "number_match": true,
+        "actual_state": {
+          "constraints": {
+            "year_min": null,
+            "year_max": null,
+            "runtime_min": null,
+            "runtime_max": null,
+            "imdb_min": null,
+            "imdb_max": null,
+            "genres_all": []
+          },
+          "excluded_genres": [],
+          "semantic_query": null,
+          "similar_to_movie_id": null,
+          "liked_titles": [
+            {
+              "title": "The Matrix",
+              "kind": "film"
+            }
+          ],
+          "disliked_titles": [
+            {
+              "title": "Titanic",
+              "kind": "film"
+            }
+          ],
+          "include_estimated_runtime": false,
+          "limit": 10,
+          "ordering": "recommended"
+        },
+        "grounded_patch": {
+          "intent": "recommend",
+          "semantic_query": null,
+          "liked_titles": [
+            {
+              "title": "The Matrix",
+              "kind": "film"
+            }
+          ],
+          "disliked_titles": [
+            {
+              "title": "Titanic",
+              "kind": "film"
+            }
+          ],
+          "reset": true
+        },
+        "seconds": 7.146
+      },
+      {
+        "message": "If I liked Friends but disliked How I Met Your Mother, what next?",
+        "valid": false,
+        "exact": false,
+        "error": "The language model returned an unsupported action",
+        "seconds": 6.765
+      },
+      {
+        "message": "I want a film like Rambo",
+        "valid": false,
+        "exact": false,
+        "error": "The language model returned an unsupported preference",
+        "seconds": 3.27
+      },
+      {
+        "message": "No horror this time",
+        "valid": false,
+        "exact": false,
+        "error": "The language model returned an unsupported action",
+        "seconds": 2.575
+      },
+      {
+        "message": "Make it four",
+        "patch": {
+          "movie_number": 4
+        },
+        "valid": true,
+        "exact": false,
+        "field_matches": {
+          "constraints": true,
+          "excluded_genres": true,
+          "semantic_query": true,
+          "liked_titles": true,
+          "disliked_titles": true,
+          "include_estimated_runtime": true,
+          "limit": true,
+          "ordering": true
+        },
+        "intent_match": true,
+        "number_match": false,
+        "actual_state": {
+          "constraints": {
+            "year_min": null,
+            "year_max": null,
+            "runtime_min": null,
+            "runtime_max": null,
+            "imdb_min": null,
+            "imdb_max": null,
+            "genres_all": []
+          },
+          "excluded_genres": [],
+          "semantic_query": null,
+          "similar_to_movie_id": null,
+          "liked_titles": [],
+          "disliked_titles": [],
+          "include_estimated_runtime": false,
+          "limit": 4,
+          "ordering": "recommended"
+        },
+        "grounded_patch": {
+          "movie_number": 4,
+          "limit": 4
+        },
+        "seconds": 1.12
+      },
+      {
+        "message": "What's film 2 about?",
+        "patch": {
+          "intent": "explain",
+          "movie_number": 2
+        },
+        "valid": true,
+        "exact": true,
+        "field_matches": {
+          "constraints": true,
+          "excluded_genres": true,
+          "semantic_query": true,
+          "liked_titles": true,
+          "disliked_titles": true,
+          "include_estimated_runtime": true,
+          "limit": true,
+          "ordering": true
+        },
+        "intent_match": true,
+        "number_match": true,
+        "actual_state": {
+          "constraints": {
+            "year_min": null,
+            "year_max": null,
+            "runtime_min": null,
+            "runtime_max": null,
+            "imdb_min": null,
+            "imdb_max": null,
+            "genres_all": []
+          },
+          "excluded_genres": [],
+          "semantic_query": null,
+          "similar_to_movie_id": null,
+          "liked_titles": [],
+          "disliked_titles": [],
+          "include_estimated_runtime": false,
+          "limit": 10,
+          "ordering": "recommended"
+        },
+        "grounded_patch": {
+          "intent": "explain",
+          "movie_number": 2
+        },
+        "seconds": 1.729
+      },
+      {
+        "message": "Rating from 7 to 8",
+        "valid": false,
+        "exact": false,
+        "error": "The language model returned an unsupported action",
+        "seconds": 2.613
+      },
+      {
+        "message": "Find the newest five dramas",
+        "valid": false,
+        "exact": false,
+        "error": "The language model returned an unsupported action",
+        "seconds": 5.114
+      }
+    ]
+  },
+  "few_shot": {
+    "valid": 10,
+    "exact": 10,
+    "total": 10,
+    "exact_accuracy": 1.0,
+    "field_accuracy": {
+      "constraints": 1.0,
+      "excluded_genres": 1.0,
+      "semantic_query": 1.0,
+      "liked_titles": 1.0,
+      "disliked_titles": 1.0,
+      "include_estimated_runtime": 1.0,
+      "limit": 1.0,
+      "ordering": 1.0
+    },
+    "rows": [
+      {
+        "message": "Give me the top five action movies in 2020",
+        "patch": {
+          "constraints": {
+            "genres_all": [
+              "Action"
+            ],
+            "year_min": 2020,
+            "year_max": 2020
+          },
+          "limit": 5,
+          "ordering": "imdb_highest"
+        },
+        "valid": true,
+        "exact": true,
+        "field_matches": {
+          "constraints": true,
+          "excluded_genres": true,
+          "semantic_query": true,
+          "liked_titles": true,
+          "disliked_titles": true,
+          "include_estimated_runtime": true,
+          "limit": true,
+          "ordering": true
+        },
+        "intent_match": true,
+        "number_match": true,
+        "actual_state": {
+          "constraints": {
+            "year_min": 2020,
+            "year_max": 2020,
+            "runtime_min": null,
+            "runtime_max": null,
+            "imdb_min": null,
+            "imdb_max": null,
+            "genres_all": [
+              "action"
+            ]
+          },
+          "excluded_genres": [],
+          "semantic_query": null,
+          "similar_to_movie_id": null,
+          "liked_titles": [],
+          "disliked_titles": [],
+          "include_estimated_runtime": false,
+          "limit": 5,
+          "ordering": "imdb_highest"
+        },
+        "grounded_patch": {
+          "limit": 5,
+          "ordering": "imdb_highest",
+          "genres_all": [
+            "Action"
+          ],
+          "year_min": 2020,
+          "year_max": 2020,
+          "reset": true
+        },
+        "seconds": 4.751
+      },
+      {
+        "message": "Show me three comedies from 2015 to 2019",
+        "patch": {
+          "constraints": {
+            "excluded_genres": [],
+            "genres_all": [
+              "Comedy"
+            ],
+            "year_max": 2019,
+            "year_min": 2015
+          },
+          "limit": 3
+        },
+        "valid": true,
+        "exact": true,
+        "field_matches": {
+          "constraints": true,
+          "excluded_genres": true,
+          "semantic_query": true,
+          "liked_titles": true,
+          "disliked_titles": true,
+          "include_estimated_runtime": true,
+          "limit": true,
+          "ordering": true
+        },
+        "intent_match": true,
+        "number_match": true,
+        "actual_state": {
+          "constraints": {
+            "year_min": 2015,
+            "year_max": 2019,
+            "runtime_min": null,
+            "runtime_max": null,
+            "imdb_min": null,
+            "imdb_max": null,
+            "genres_all": [
+              "comedy"
+            ]
+          },
+          "excluded_genres": [],
+          "semantic_query": null,
+          "similar_to_movie_id": null,
+          "liked_titles": [],
+          "disliked_titles": [],
+          "include_estimated_runtime": false,
+          "limit": 3,
+          "ordering": "recommended"
+        },
+        "grounded_patch": {
+          "limit": 3,
+          "excluded_genres": [],
+          "genres_all": [
+            "Comedy"
+          ],
+          "year_max": 2019,
+          "year_min": 2015,
+          "reset": true
+        },
+        "seconds": 4.597
+      },
+      {
+        "message": "I enjoyed The Matrix but hated Titanic; what next?",
+        "patch": {
+          "constraints": {
+            "genres_all": [
+              "Action",
+              "Sci-Fi"
+            ],
+            "excluded_genres": [
+              "Drama",
+              "Romance"
+            ],
+            "semantic_query": "The Matrix"
+          },
+          "liked_titles": [
+            {
+              "title": "The Matrix",
+              "kind": "film"
+            }
+          ],
+          "disliked_titles": [
+            {
+              "title": "Titanic",
+              "kind": "film"
+            }
+          ],
+          "ordering": "recommended",
+          "limit": 10
+        },
+        "valid": true,
+        "exact": true,
+        "field_matches": {
+          "constraints": true,
+          "excluded_genres": true,
+          "semantic_query": true,
+          "liked_titles": true,
+          "disliked_titles": true,
+          "include_estimated_runtime": true,
+          "limit": true,
+          "ordering": true
+        },
+        "intent_match": true,
+        "number_match": true,
+        "actual_state": {
+          "constraints": {
+            "year_min": null,
+            "year_max": null,
+            "runtime_min": null,
+            "runtime_max": null,
+            "imdb_min": null,
+            "imdb_max": null,
+            "genres_all": []
+          },
+          "excluded_genres": [],
+          "semantic_query": null,
+          "similar_to_movie_id": null,
+          "liked_titles": [
+            {
+              "title": "The Matrix",
+              "kind": "film"
+            }
+          ],
+          "disliked_titles": [
+            {
+              "title": "Titanic",
+              "kind": "film"
+            }
+          ],
+          "include_estimated_runtime": false,
+          "limit": 10,
+          "ordering": "recommended"
+        },
+        "grounded_patch": {
+          "liked_titles": [
+            {
+              "title": "The Matrix",
+              "kind": "film"
+            }
+          ],
+          "disliked_titles": [
+            {
+              "title": "Titanic",
+              "kind": "film"
+            }
+          ],
+          "semantic_query": null,
+          "reset": true
+        },
+        "seconds": 7.876
+      },
+      {
+        "message": "If I liked Friends but disliked How I Met Your Mother, what next?",
+        "patch": {
+          "intent": "recommend",
+          "liked_titles": [
+            {
+              "title": "Friends",
+              "kind": "series"
+            }
+          ],
+          "disliked_titles": [
+            {
+              "title": "How I Met Your Mother",
+              "kind": "series"
+            }
+          ]
+        },
+        "valid": true,
+        "exact": true,
+        "field_matches": {
+          "constraints": true,
+          "excluded_genres": true,
+          "semantic_query": true,
+          "liked_titles": true,
+          "disliked_titles": true,
+          "include_estimated_runtime": true,
+          "limit": true,
+          "ordering": true
+        },
+        "intent_match": true,
+        "number_match": true,
+        "actual_state": {
+          "constraints": {
+            "year_min": null,
+            "year_max": null,
+            "runtime_min": null,
+            "runtime_max": null,
+            "imdb_min": null,
+            "imdb_max": null,
+            "genres_all": []
+          },
+          "excluded_genres": [],
+          "semantic_query": null,
+          "similar_to_movie_id": null,
+          "liked_titles": [
+            {
+              "title": "Friends",
+              "kind": "series"
+            }
+          ],
+          "disliked_titles": [
+            {
+              "title": "How I Met Your Mother",
+              "kind": "series"
+            }
+          ],
+          "include_estimated_runtime": false,
+          "limit": 10,
+          "ordering": "recommended"
+        },
+        "grounded_patch": {
+          "intent": "recommend",
+          "liked_titles": [
+            {
+              "title": "Friends",
+              "kind": "series"
+            }
+          ],
+          "disliked_titles": [
+            {
+              "title": "How I Met Your Mother",
+              "kind": "series"
+            }
+          ],
+          "reset": true,
+          "semantic_query": null
+        },
+        "seconds": 6.371
+      },
+      {
+        "message": "I want a film like Rambo",
+        "patch": {
+          "constraints": {
+            "semantic_query": "Rambo"
+          },
+          "ordering": "recommended",
+          "limit": 10
+        },
+        "valid": true,
+        "exact": true,
+        "field_matches": {
+          "constraints": true,
+          "excluded_genres": true,
+          "semantic_query": true,
+          "liked_titles": true,
+          "disliked_titles": true,
+          "include_estimated_runtime": true,
+          "limit": true,
+          "ordering": true
+        },
+        "intent_match": true,
+        "number_match": true,
+        "actual_state": {
+          "constraints": {
+            "year_min": null,
+            "year_max": null,
+            "runtime_min": null,
+            "runtime_max": null,
+            "imdb_min": null,
+            "imdb_max": null,
+            "genres_all": []
+          },
+          "excluded_genres": [],
+          "semantic_query": "Rambo",
+          "similar_to_movie_id": null,
+          "liked_titles": [],
+          "disliked_titles": [],
+          "include_estimated_runtime": false,
+          "limit": 1,
+          "ordering": "recommended"
+        },
+        "grounded_patch": {
+          "limit": 1,
+          "semantic_query": "Rambo",
+          "reset": true
+        },
+        "seconds": 3.158
+      },
+      {
+        "message": "No horror this time",
+        "patch": {
+          "constraints": {
+            "excluded_genres": [
+              "Horror"
+            ]
+          }
+        },
+        "valid": true,
+        "exact": true,
+        "field_matches": {
+          "constraints": true,
+          "excluded_genres": true,
+          "semantic_query": true,
+          "liked_titles": true,
+          "disliked_titles": true,
+          "include_estimated_runtime": true,
+          "limit": true,
+          "ordering": true
+        },
+        "intent_match": true,
+        "number_match": true,
+        "actual_state": {
+          "constraints": {
+            "year_min": null,
+            "year_max": null,
+            "runtime_min": null,
+            "runtime_max": null,
+            "imdb_min": null,
+            "imdb_max": null,
+            "genres_all": [
+              "action"
+            ]
+          },
+          "excluded_genres": [
+            "horror"
+          ],
+          "semantic_query": null,
+          "similar_to_movie_id": null,
+          "liked_titles": [],
+          "disliked_titles": [],
+          "include_estimated_runtime": false,
+          "limit": 10,
+          "ordering": "recommended"
+        },
+        "grounded_patch": {
+          "excluded_genres": [
+            "Horror"
+          ]
+        },
+        "seconds": 2.341
+      },
+      {
+        "message": "Make it four",
+        "patch": {
+          "constraints": {
+            "limit": 4
+          }
+        },
+        "valid": true,
+        "exact": true,
+        "field_matches": {
+          "constraints": true,
+          "excluded_genres": true,
+          "semantic_query": true,
+          "liked_titles": true,
+          "disliked_titles": true,
+          "include_estimated_runtime": true,
+          "limit": true,
+          "ordering": true
+        },
+        "intent_match": true,
+        "number_match": true,
+        "actual_state": {
+          "constraints": {
+            "year_min": null,
+            "year_max": null,
+            "runtime_min": null,
+            "runtime_max": null,
+            "imdb_min": null,
+            "imdb_max": null,
+            "genres_all": []
+          },
+          "excluded_genres": [],
+          "semantic_query": null,
+          "similar_to_movie_id": null,
+          "liked_titles": [],
+          "disliked_titles": [],
+          "include_estimated_runtime": false,
+          "limit": 4,
+          "ordering": "recommended"
+        },
+        "grounded_patch": {
+          "limit": 4
+        },
+        "seconds": 1.947
+      },
+      {
+        "message": "What's film 2 about?",
+        "patch": {
+          "intent": "explain",
+          "movie_number": 2
+        },
+        "valid": true,
+        "exact": true,
+        "field_matches": {
+          "constraints": true,
+          "excluded_genres": true,
+          "semantic_query": true,
+          "liked_titles": true,
+          "disliked_titles": true,
+          "include_estimated_runtime": true,
+          "limit": true,
+          "ordering": true
+        },
+        "intent_match": true,
+        "number_match": true,
+        "actual_state": {
+          "constraints": {
+            "year_min": null,
+            "year_max": null,
+            "runtime_min": null,
+            "runtime_max": null,
+            "imdb_min": null,
+            "imdb_max": null,
+            "genres_all": []
+          },
+          "excluded_genres": [],
+          "semantic_query": null,
+          "similar_to_movie_id": null,
+          "liked_titles": [],
+          "disliked_titles": [],
+          "include_estimated_runtime": false,
+          "limit": 10,
+          "ordering": "recommended"
+        },
+        "grounded_patch": {
+          "intent": "explain",
+          "movie_number": 2
+        },
+        "seconds": 2.195
+      },
+      {
+        "message": "Rating from 7 to 8",
+        "patch": {
+          "constraints": {
+            "imdb_min": 7,
+            "imdb_max": 8
+          }
+        },
+        "valid": true,
+        "exact": true,
+        "field_matches": {
+          "constraints": true,
+          "excluded_genres": true,
+          "semantic_query": true,
+          "liked_titles": true,
+          "disliked_titles": true,
+          "include_estimated_runtime": true,
+          "limit": true,
+          "ordering": true
+        },
+        "intent_match": true,
+        "number_match": true,
+        "actual_state": {
+          "constraints": {
+            "year_min": null,
+            "year_max": null,
+            "runtime_min": null,
+            "runtime_max": null,
+            "imdb_min": 7.0,
+            "imdb_max": 8.0,
+            "genres_all": []
+          },
+          "excluded_genres": [],
+          "semantic_query": null,
+          "similar_to_movie_id": null,
+          "liked_titles": [],
+          "disliked_titles": [],
+          "include_estimated_runtime": false,
+          "limit": 10,
+          "ordering": "recommended"
+        },
+        "grounded_patch": {
+          "imdb_min": 7,
+          "imdb_max": 8
+        },
+        "seconds": 2.661
+      },
+      {
+        "message": "Find the newest five dramas",
+        "patch": {
+          "constraints": {
+            "genres_all": [
+              "Drama"
+            ],
+            "year_min": null,
+            "year_max": null
+          },
+          "ordering": "newest",
+          "limit": 5
+        },
+        "valid": true,
+        "exact": true,
+        "field_matches": {
+          "constraints": true,
+          "excluded_genres": true,
+          "semantic_query": true,
+          "liked_titles": true,
+          "disliked_titles": true,
+          "include_estimated_runtime": true,
+          "limit": true,
+          "ordering": true
+        },
+        "intent_match": true,
+        "number_match": true,
+        "actual_state": {
+          "constraints": {
+            "year_min": null,
+            "year_max": null,
+            "runtime_min": null,
+            "runtime_max": null,
+            "imdb_min": null,
+            "imdb_max": null,
+            "genres_all": [
+              "drama"
+            ]
+          },
+          "excluded_genres": [],
+          "semantic_query": null,
+          "similar_to_movie_id": null,
+          "liked_titles": [],
+          "disliked_titles": [],
+          "include_estimated_runtime": false,
+          "limit": 10,
+          "ordering": "newest"
+        },
+        "grounded_patch": {
+          "ordering": "newest",
+          "genres_all": [
+            "Drama"
+          ],
+          "reset": true
+        },
+        "seconds": 3.916
+      }
+    ]
+  },
+  "cot_style": {
+    "valid": 10,
+    "exact": 10,
+    "total": 10,
+    "exact_accuracy": 1.0,
+    "field_accuracy": {
+      "constraints": 1.0,
+      "excluded_genres": 1.0,
+      "semantic_query": 1.0,
+      "liked_titles": 1.0,
+      "disliked_titles": 1.0,
+      "include_estimated_runtime": 1.0,
+      "limit": 1.0,
+      "ordering": 1.0
+    },
+    "rows": [
+      {
+        "message": "Give me the top five action movies in 2020",
+        "patch": {
+          "constraints": {
+            "genres_all": [
+              "Action"
+            ],
+            "year_min": 2020,
+            "year_max": 2020
+          },
+          "limit": 5,
+          "ordering": "imdb_highest"
+        },
+        "valid": true,
+        "exact": true,
+        "field_matches": {
+          "constraints": true,
+          "excluded_genres": true,
+          "semantic_query": true,
+          "liked_titles": true,
+          "disliked_titles": true,
+          "include_estimated_runtime": true,
+          "limit": true,
+          "ordering": true
+        },
+        "intent_match": true,
+        "number_match": true,
+        "actual_state": {
+          "constraints": {
+            "year_min": 2020,
+            "year_max": 2020,
+            "runtime_min": null,
+            "runtime_max": null,
+            "imdb_min": null,
+            "imdb_max": null,
+            "genres_all": [
+              "action"
+            ]
+          },
+          "excluded_genres": [],
+          "semantic_query": null,
+          "similar_to_movie_id": null,
+          "liked_titles": [],
+          "disliked_titles": [],
+          "include_estimated_runtime": false,
+          "limit": 5,
+          "ordering": "imdb_highest"
+        },
+        "grounded_patch": {
+          "limit": 5,
+          "ordering": "imdb_highest",
+          "genres_all": [
+            "Action"
+          ],
+          "year_min": 2020,
+          "year_max": 2020,
+          "reset": true
+        },
+        "seconds": 4.868
+      },
+      {
+        "message": "Show me three comedies from 2015 to 2019",
+        "patch": {
+          "constraints": {
+            "genres_all": [
+              "Comedy"
+            ],
+            "year_min": 2015,
+            "year_max": 2019
+          },
+          "limit": 3
+        },
+        "valid": true,
+        "exact": true,
+        "field_matches": {
+          "constraints": true,
+          "excluded_genres": true,
+          "semantic_query": true,
+          "liked_titles": true,
+          "disliked_titles": true,
+          "include_estimated_runtime": true,
+          "limit": true,
+          "ordering": true
+        },
+        "intent_match": true,
+        "number_match": true,
+        "actual_state": {
+          "constraints": {
+            "year_min": 2015,
+            "year_max": 2019,
+            "runtime_min": null,
+            "runtime_max": null,
+            "imdb_min": null,
+            "imdb_max": null,
+            "genres_all": [
+              "comedy"
+            ]
+          },
+          "excluded_genres": [],
+          "semantic_query": null,
+          "similar_to_movie_id": null,
+          "liked_titles": [],
+          "disliked_titles": [],
+          "include_estimated_runtime": false,
+          "limit": 3,
+          "ordering": "recommended"
+        },
+        "grounded_patch": {
+          "limit": 3,
+          "genres_all": [
+            "Comedy"
+          ],
+          "year_min": 2015,
+          "year_max": 2019,
+          "reset": true
+        },
+        "seconds": 4.992
+      },
+      {
+        "message": "I enjoyed The Matrix but hated Titanic; what next?",
+        "patch": {
+          "intent": "recommend",
+          "liked_titles": [
+            {
+              "title": "The Matrix",
+              "kind": "film"
+            }
+          ],
+          "disliked_titles": [
+            {
+              "title": "Titanic",
+              "kind": "film"
+            }
+          ]
+        },
+        "valid": true,
+        "exact": true,
+        "field_matches": {
+          "constraints": true,
+          "excluded_genres": true,
+          "semantic_query": true,
+          "liked_titles": true,
+          "disliked_titles": true,
+          "include_estimated_runtime": true,
+          "limit": true,
+          "ordering": true
+        },
+        "intent_match": true,
+        "number_match": true,
+        "actual_state": {
+          "constraints": {
+            "year_min": null,
+            "year_max": null,
+            "runtime_min": null,
+            "runtime_max": null,
+            "imdb_min": null,
+            "imdb_max": null,
+            "genres_all": []
+          },
+          "excluded_genres": [],
+          "semantic_query": null,
+          "similar_to_movie_id": null,
+          "liked_titles": [
+            {
+              "title": "The Matrix",
+              "kind": "film"
+            }
+          ],
+          "disliked_titles": [
+            {
+              "title": "Titanic",
+              "kind": "film"
+            }
+          ],
+          "include_estimated_runtime": false,
+          "limit": 10,
+          "ordering": "recommended"
+        },
+        "grounded_patch": {
+          "intent": "recommend",
+          "liked_titles": [
+            {
+              "title": "The Matrix",
+              "kind": "film"
+            }
+          ],
+          "disliked_titles": [
+            {
+              "title": "Titanic",
+              "kind": "film"
+            }
+          ],
+          "reset": true,
+          "semantic_query": null
+        },
+        "seconds": 5.361
+      },
+      {
+        "message": "If I liked Friends but disliked How I Met Your Mother, what next?",
+        "patch": {
+          "intent": "recommend",
+          "liked_titles": [
+            {
+              "title": "Friends",
+              "kind": "series"
+            }
+          ],
+          "disliked_titles": [
+            {
+              "title": "How I Met Your Mother",
+              "kind": "series"
+            }
+          ]
+        },
+        "valid": true,
+        "exact": true,
+        "field_matches": {
+          "constraints": true,
+          "excluded_genres": true,
+          "semantic_query": true,
+          "liked_titles": true,
+          "disliked_titles": true,
+          "include_estimated_runtime": true,
+          "limit": true,
+          "ordering": true
+        },
+        "intent_match": true,
+        "number_match": true,
+        "actual_state": {
+          "constraints": {
+            "year_min": null,
+            "year_max": null,
+            "runtime_min": null,
+            "runtime_max": null,
+            "imdb_min": null,
+            "imdb_max": null,
+            "genres_all": []
+          },
+          "excluded_genres": [],
+          "semantic_query": null,
+          "similar_to_movie_id": null,
+          "liked_titles": [
+            {
+              "title": "Friends",
+              "kind": "series"
+            }
+          ],
+          "disliked_titles": [
+            {
+              "title": "How I Met Your Mother",
+              "kind": "series"
+            }
+          ],
+          "include_estimated_runtime": false,
+          "limit": 10,
+          "ordering": "recommended"
+        },
+        "grounded_patch": {
+          "intent": "recommend",
+          "liked_titles": [
+            {
+              "title": "Friends",
+              "kind": "series"
+            }
+          ],
+          "disliked_titles": [
+            {
+              "title": "How I Met Your Mother",
+              "kind": "series"
+            }
+          ],
+          "reset": true,
+          "semantic_query": null
+        },
+        "seconds": 6.293
+      },
+      {
+        "message": "I want a film like Rambo",
+        "patch": {
+          "constraints": {
+            "semantic_query": "Rambo"
+          },
+          "ordering": "recommended",
+          "limit": 10
+        },
+        "valid": true,
+        "exact": true,
+        "field_matches": {
+          "constraints": true,
+          "excluded_genres": true,
+          "semantic_query": true,
+          "liked_titles": true,
+          "disliked_titles": true,
+          "include_estimated_runtime": true,
+          "limit": true,
+          "ordering": true
+        },
+        "intent_match": true,
+        "number_match": true,
+        "actual_state": {
+          "constraints": {
+            "year_min": null,
+            "year_max": null,
+            "runtime_min": null,
+            "runtime_max": null,
+            "imdb_min": null,
+            "imdb_max": null,
+            "genres_all": []
+          },
+          "excluded_genres": [],
+          "semantic_query": "Rambo",
+          "similar_to_movie_id": null,
+          "liked_titles": [],
+          "disliked_titles": [],
+          "include_estimated_runtime": false,
+          "limit": 1,
+          "ordering": "recommended"
+        },
+        "grounded_patch": {
+          "limit": 1,
+          "semantic_query": "Rambo",
+          "reset": true
+        },
+        "seconds": 3.159
+      },
+      {
+        "message": "No horror this time",
+        "patch": {
+          "constraints": {
+            "excluded_genres": [
+              "Horror"
+            ]
+          }
+        },
+        "valid": true,
+        "exact": true,
+        "field_matches": {
+          "constraints": true,
+          "excluded_genres": true,
+          "semantic_query": true,
+          "liked_titles": true,
+          "disliked_titles": true,
+          "include_estimated_runtime": true,
+          "limit": true,
+          "ordering": true
+        },
+        "intent_match": true,
+        "number_match": true,
+        "actual_state": {
+          "constraints": {
+            "year_min": null,
+            "year_max": null,
+            "runtime_min": null,
+            "runtime_max": null,
+            "imdb_min": null,
+            "imdb_max": null,
+            "genres_all": [
+              "action"
+            ]
+          },
+          "excluded_genres": [
+            "horror"
+          ],
+          "semantic_query": null,
+          "similar_to_movie_id": null,
+          "liked_titles": [],
+          "disliked_titles": [],
+          "include_estimated_runtime": false,
+          "limit": 10,
+          "ordering": "recommended"
+        },
+        "grounded_patch": {
+          "excluded_genres": [
+            "Horror"
+          ]
+        },
+        "seconds": 2.373
+      },
+      {
+        "message": "Make it four",
+        "patch": {
+          "constraints": {
+            "limit": 4
+          }
+        },
+        "valid": true,
+        "exact": true,
+        "field_matches": {
+          "constraints": true,
+          "excluded_genres": true,
+          "semantic_query": true,
+          "liked_titles": true,
+          "disliked_titles": true,
+          "include_estimated_runtime": true,
+          "limit": true,
+          "ordering": true
+        },
+        "intent_match": true,
+        "number_match": true,
+        "actual_state": {
+          "constraints": {
+            "year_min": null,
+            "year_max": null,
+            "runtime_min": null,
+            "runtime_max": null,
+            "imdb_min": null,
+            "imdb_max": null,
+            "genres_all": []
+          },
+          "excluded_genres": [],
+          "semantic_query": null,
+          "similar_to_movie_id": null,
+          "liked_titles": [],
+          "disliked_titles": [],
+          "include_estimated_runtime": false,
+          "limit": 4,
+          "ordering": "recommended"
+        },
+        "grounded_patch": {
+          "limit": 4
+        },
+        "seconds": 2.017
+      },
+      {
+        "message": "What's film 2 about?",
+        "patch": {
+          "intent": "explain",
+          "movie_number": 2
+        },
+        "valid": true,
+        "exact": true,
+        "field_matches": {
+          "constraints": true,
+          "excluded_genres": true,
+          "semantic_query": true,
+          "liked_titles": true,
+          "disliked_titles": true,
+          "include_estimated_runtime": true,
+          "limit": true,
+          "ordering": true
+        },
+        "intent_match": true,
+        "number_match": true,
+        "actual_state": {
+          "constraints": {
+            "year_min": null,
+            "year_max": null,
+            "runtime_min": null,
+            "runtime_max": null,
+            "imdb_min": null,
+            "imdb_max": null,
+            "genres_all": []
+          },
+          "excluded_genres": [],
+          "semantic_query": null,
+          "similar_to_movie_id": null,
+          "liked_titles": [],
+          "disliked_titles": [],
+          "include_estimated_runtime": false,
+          "limit": 10,
+          "ordering": "recommended"
+        },
+        "grounded_patch": {
+          "intent": "explain",
+          "movie_number": 2
+        },
+        "seconds": 2.892
+      },
+      {
+        "message": "Rating from 7 to 8",
+        "patch": {
+          "constraints": {
+            "imdb_min": 7,
+            "imdb_max": 8
+          },
+          "limit": 10,
+          "ordering": "recommended"
+        },
+        "valid": true,
+        "exact": true,
+        "field_matches": {
+          "constraints": true,
+          "excluded_genres": true,
+          "semantic_query": true,
+          "liked_titles": true,
+          "disliked_titles": true,
+          "include_estimated_runtime": true,
+          "limit": true,
+          "ordering": true
+        },
+        "intent_match": true,
+        "number_match": true,
+        "actual_state": {
+          "constraints": {
+            "year_min": null,
+            "year_max": null,
+            "runtime_min": null,
+            "runtime_max": null,
+            "imdb_min": 7.0,
+            "imdb_max": 8.0,
+            "genres_all": []
+          },
+          "excluded_genres": [],
+          "semantic_query": null,
+          "similar_to_movie_id": null,
+          "liked_titles": [],
+          "disliked_titles": [],
+          "include_estimated_runtime": false,
+          "limit": 10,
+          "ordering": "recommended"
+        },
+        "grounded_patch": {
+          "imdb_min": 7,
+          "imdb_max": 8
+        },
+        "seconds": 3.879
+      },
+      {
+        "message": "Find the newest five dramas",
+        "patch": {
+          "constraints": {
+            "year_min": 2023,
+            "genres_all": [
+              "Drama"
+            ],
+            "ordering": "newest",
+            "limit": 5
+          }
+        },
+        "valid": true,
+        "exact": true,
+        "field_matches": {
+          "constraints": true,
+          "excluded_genres": true,
+          "semantic_query": true,
+          "liked_titles": true,
+          "disliked_titles": true,
+          "include_estimated_runtime": true,
+          "limit": true,
+          "ordering": true
+        },
+        "intent_match": true,
+        "number_match": true,
+        "actual_state": {
+          "constraints": {
+            "year_min": null,
+            "year_max": null,
+            "runtime_min": null,
+            "runtime_max": null,
+            "imdb_min": null,
+            "imdb_max": null,
+            "genres_all": [
+              "drama"
+            ]
+          },
+          "excluded_genres": [],
+          "semantic_query": null,
+          "similar_to_movie_id": null,
+          "liked_titles": [],
+          "disliked_titles": [],
+          "include_estimated_runtime": false,
+          "limit": 10,
+          "ordering": "newest"
+        },
+        "grounded_patch": {
+          "genres_all": [
+            "Drama"
+          ],
+          "ordering": "newest",
+          "reset": true
+        },
+        "seconds": 3.867
+      }
+    ]
+  }
+}

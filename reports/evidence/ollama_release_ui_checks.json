@@ -1,0 +1,35 @@
+{
+  "exceptions": 0,
+  "buttons": [
+    "Find similar",
+    "More info",
+    "View The Shawshank Redemption",
+    "View Pulp Fiction",
+    "View The Matrix",
+    "View Forrest Gump",
+    "View The Silence of the Lambs",
+    "View Star Wars: Episode IV - A New Hope",
+    "View The Matrix",
+    "View Star Wars: Episode IV - A New Hope",
+    "View Star Wars: Episode V - The Empire Strikes Back",
+    "View Star Wars: Episode VI - Return of the Jedi",
+    "View Terminator 2: Judgment Day",
+    "View Inception",
+    "View The Shawshank Redemption",
+    "View Pulp Fiction",
+    "View Forrest Gump",
+    "View Fight Club",
+    "View Schindler's List",
+    "View The Godfather",
+    "Find my next film"
+  ],
+  "text_inputs": [
+    "Search movies"
+  ],
+  "titles": [],
+  "search_rendered": true,
+  "live_ui_chat": {
+    "count": 3,
+    "mode": "popularity"
+  }
+}
